@@ -1,6 +1,6 @@
 ![logo](https://github.com/Chandu7a7/Chandu7a7/blob/main/github%20banner.png)
 <h1 align="center">Hi 👋, I'm Chandrabhan Gadeshwar</h1>
-<h3 align="center">A passionate full stack developer from India</h3>
+<h3 align="center">Co-Founder @Tavqen Technologies</h3>
 
 <img align="right" alt="coding" width="400" src="https://miro.medium.com/v2/resize:fit:1400/0*JfHewXVjgsp7r3ZK.gif">
 
@@ -9,10 +9,6 @@
 - 🥇 Winner Smart India Hackathon 2025 (Software Edition).
 
 - 🌱 I’m currently learning **Java , React Native**
-
-
-- 👨‍💻 All of my projects are available at [https://linktr.ee/chandu7a7](https://linktr.ee/chandu7a7)
-
 - 📫 How to reach me **chandugadeshwer@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
